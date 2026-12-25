@@ -97,6 +97,7 @@ body {
     padding: 2rem;
     border-radius: 0.5rem;
     background-color: var(--color-purple-500);
+    box-shadow: 40px 60px 50px -47px hsl(from var(--color-grey-500) h s l/24.74%);
 }
 
 .cards {
@@ -174,7 +175,7 @@ body {
         grid-column: span 2;
         background-image: url(./images/bg-pattern-quotation.svg);
         background-repeat: no-repeat;
-        background-position: right 167px bottom 168px;
+        background-position: right 167px top 0;
     }
 
     .patrick {
@@ -195,7 +196,7 @@ body {
     }
 
     .daniel {
-        background-position: right 60px bottom 186px;
+        background-position: right 60px top 0;
     }
 
     .kira {
